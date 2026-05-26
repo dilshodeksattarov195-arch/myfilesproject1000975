@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "searcherocess",
+        "uuid": 6123000,
+        "checksum": "gu19m"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
